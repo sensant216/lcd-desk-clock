@@ -1,6 +1,8 @@
 # 拾光台 · 极简桌面时钟
 
 > 本仓库是「拾光台 · 极简桌面时钟」的 **Qoder Sites 站点** 部署产物（静站点文件副本），用于归档与 GitHub 托管。
+>
+> 如果这个项目对你有帮助，欢迎在右上角点个 **Star** 支持一下，也欢迎分享给有需要的朋友。你的每一个 Star 都是持续更新的动力，谢谢！
 
 [![Qoder Site](https://img.shields.io/badge/Qoder%20Site-lcd--desk--clock-6f4e37)](https://lcd-desk-clock-k9lxk79ifdm.qoder.zone)
 
